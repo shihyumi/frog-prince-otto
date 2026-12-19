@@ -1,4 +1,3 @@
-# frog-prince-otto
 # 青蛙王子 Otto：情境互動雙足機器人
 **Frog Prince Otto: An Interactive Biped Robot with Obstacle Avoidance and Emotional Dance**
 
